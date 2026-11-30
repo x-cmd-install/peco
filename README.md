@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,912 · **Forks**: 234 · **Open issues**: 220 · **Contributors**: 61
+- **Stars**: 7,914 · **Forks**: 234 · **Open issues**: 220 · **Contributors**: 61
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 2 | 2 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 0 | 6 | 2 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 0 | 12 | 2 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 0 | 27 | 3 | 3 | 1 | 0 |
-| 360d | 2025-12-04 | 1 | 273 | 3 | 7 | 1 | 0 |
-| last720d | 2024-12-09 | 1 | 277 | 3 | 8 | 1 | 616 |
+| 30d | 2026-10-31 | 0 | 2 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-01 | 0 | 6 | 2 | 0 | 0 | 6 |
+| 90d | 2026-09-01 | 0 | 12 | 2 | 0 | 0 | 12 |
+| last180d | 2026-06-03 | 0 | 25 | 3 | 2 | 1 | 25 |
+| 360d | 2025-12-05 | 1 | 273 | 3 | 7 | 1 | 325 |
+| last720d | 2024-12-10 | 1 | 277 | 3 | 8 | 1 | 616 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for peco lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:16:50Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:12:13Z._
