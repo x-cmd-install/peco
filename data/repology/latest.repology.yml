@@ -1,10 +1,3 @@
-- repo: chocolatey
-  binname: peco
-  visiblename: Win32 peco
-  version: 0.5.8
-  origversion: null
-  status: outdated
-  summary: Simplistic interactive filtering tool
 - repo: chromebrew
   srcname: peco
   visiblename: peco
@@ -14,7 +7,33 @@
   summary: Simplistic interactive filtering tool
   licenses:
     - MIT
-- repo: nix_stable_25_11
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: peco
+  binnames:
+    - peco
+  visiblename: peco
+  version: 0.5.10
+  origversion: 0.5.10-1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - tsu.root@gmail.com
+  categories:
+    - misc
+- repo: aur
+  srcname: peco-git
+  binname: peco-git
+  visiblename: peco-git
+  version: 0.5.11.r18.g51f38bf
+  origversion: 0.5.11.r18.g51f38bf-1
+  status: rolling
+  summary: Simplistic interactive filtering tool.
+  maintainers:
+    - aksr@aur
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
   srcname: peco
   visiblename: peco
   version: 0.5.11
@@ -25,29 +44,24 @@
     - mail@pascal-wittmann.de
   licenses:
     - MIT
-- repo: wikidata
-  srcname: Q104630989
-  visiblename: peco
-  version: 0.6.0
+- repo: chocolatey
+  binname: peco
+  visiblename: Win32 peco
+  version: 0.5.8
   origversion: null
-  status: newest
-  summary: simplistic interactive filtering tool
-  licenses:
-    - MIT License
-- repo: rpmsphere
-  srcname: peco
-  binnames:
-    - peco
-    - peco-debuginfo
-  visiblename: peco
-  version: 0.5.10
-  origversion: 0.5.10-1
   status: outdated
   summary: Simplistic interactive filtering tool
+- repo: nix_stable_24_11
+  srcname: peco
+  visiblename: peco
+  version: 0.5.11
+  origversion: null
+  status: outdated
+  summary: Simplistic interactive filtering tool
+  maintainers:
+    - mail@pascal-wittmann.de
   licenses:
-    - MIT License
-  categories:
-    - Applications/Text
+    - MIT
 - repo: altsisyphus
   srcname: peco
   binnames:
@@ -73,18 +87,6 @@
   origversion: 0.6.0-1
   status: newest
   summary: Simplistic interactive filtering tool
-  licenses:
-    - MIT
-- repo: aur
-  srcname: peco-git
-  binname: peco-git
-  visiblename: peco-git
-  version: 0.5.11.r18.g51f38bf
-  origversion: 0.5.11.r18.g51f38bf-1
-  status: rolling
-  summary: Simplistic interactive filtering tool.
-  maintainers:
-    - aksr@aur
   licenses:
     - MIT
 - repo: debian_11
@@ -179,20 +181,6 @@
   visiblename: peco
   version: 0.5.1
   origversion: 0.5.1-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - tsu.root@gmail.com
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: peco
-  binnames:
-    - peco
-  visiblename: peco
-  version: 0.5.10
-  origversion: 0.5.10-1
   status: outdated
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
@@ -389,29 +377,18 @@
   summary: Simplistic interactive filtering tool
   licenses:
     - MIT
-- repo: nix_stable_24_05
-  srcname: peco
-  visiblename: peco
-  version: 0.5.11
-  origversion: null
-  status: outdated
-  summary: Simplistic interactive filtering tool
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: peco
-  visiblename: peco
-  version: 0.5.11
-  origversion: null
-  status: outdated
-  summary: Simplistic interactive filtering tool
-  maintainers:
-    - mail@pascal-wittmann.de
-  licenses:
-    - MIT
 - repo: nix_stable_25_05
+  srcname: peco
+  visiblename: peco
+  version: 0.5.11
+  origversion: null
+  status: outdated
+  summary: Simplistic interactive filtering tool
+  maintainers:
+    - mail@pascal-wittmann.de
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
   srcname: peco
   visiblename: peco
   version: 0.5.11
@@ -433,7 +410,7 @@
     - mail@pascal-wittmann.de
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: peco
   visiblename: peco
   version: 0.6.0
@@ -444,15 +421,15 @@
     - mail@pascal-wittmann.de
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: peco
-  binname: peco
   visiblename: peco
   version: 0.6.0
-  origversion: 0.6.0-1
+  origversion: null
   status: newest
   summary: Simplistic interactive filtering tool
+  maintainers:
+    - mail@pascal-wittmann.de
   licenses:
     - MIT
 - repo: pardus_21
@@ -497,20 +474,6 @@
     - tsu.root@gmail.com
   categories:
     - misc
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: peco
-  binnames:
-    - peco
-  visiblename: peco
-  version: 0.5.1
-  origversion: 0.5.1-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - tsu.root@gmail.com
-  categories:
-    - devel
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: peco
@@ -581,6 +544,20 @@
     - tsu.root@gmail.com
   categories:
     - misc
+- repo: rpmsphere
+  srcname: peco
+  binnames:
+    - peco
+    - peco-debuginfo
+  visiblename: peco
+  version: 0.5.10
+  origversion: 0.5.10-1
+  status: outdated
+  summary: Simplistic interactive filtering tool
+  licenses:
+    - MIT License
+  categories:
+    - Applications/Text
 - repo: scoop
   subrepo: main
   binname: peco
@@ -767,3 +744,12 @@
     - leah@vuxu.org
   licenses:
     - MIT
+- repo: wikidata
+  srcname: Q104630989
+  visiblename: peco
+  version: 0.6.0
+  origversion: null
+  status: newest
+  summary: simplistic interactive filtering tool
+  licenses:
+    - MIT License
