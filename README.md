@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,913 · **Forks**: 234 · **Open issues**: 220 · **Contributors**: 61
+- **Stars**: 7,911 · **Forks**: 234 · **Open issues**: 220 · **Contributors**: 61
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 2 | 2 | 0 | 0 | 2 |
-| last60d | 2026-10-04 | 0 | 6 | 2 | 0 | 0 | 6 |
-| 90d | 2026-09-04 | 0 | 12 | 2 | 0 | 0 | 12 |
-| last180d | 2026-06-06 | 0 | 24 | 2 | 2 | 0 | 25 |
-| 360d | 2025-12-08 | 1 | 273 | 3 | 7 | 1 | 325 |
-| last720d | 2024-12-13 | 1 | 277 | 3 | 8 | 1 | 616 |
+| 30d | 2026-11-04 | 0 | 2 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-05 | 0 | 6 | 2 | 0 | 0 | 6 |
+| 90d | 2026-09-05 | 0 | 11 | 2 | 0 | 0 | 12 |
+| last180d | 2026-06-07 | 0 | 24 | 2 | 2 | 0 | 25 |
+| 360d | 2025-12-09 | 1 | 273 | 3 | 7 | 1 | 325 |
+| last720d | 2024-12-14 | 1 | 277 | 3 | 8 | 1 | 616 |
 
 ## Release assets
 
@@ -75,6 +75,22 @@ Lowest-scoring checks:
 | [peco_0.6.0_linux_armv6.tar.gz](https://github.com/peco/peco/releases/download/v0.6.0/peco_0.6.0_linux_armv6.tar.gz) | 1.7 MiB | `native/linux/arm` |
 | [peco_0.6.0_windows_amd64.zip](https://github.com/peco/peco/releases/download/v0.6.0/peco_0.6.0_windows_amd64.zip) | 1.9 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **58** distros on [repology.org](https://repology.org/project/peco). **16** are ✅ on the latest upstream release, **37** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.5.10` | ⚠️ outdated |
+| Debian 14 | `0.5.10` | ⚠️ outdated |
+| Debian 13 | `0.5.10` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.5.10` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.5.10` | ⚠️ outdated |
+| Arch | `0.6.0` | ✅ latest |
+| Homebrew | `0.6.0` | ✅ latest |
+| Nix unstable | `0.6.0` | ✅ latest |
+| Void | `0.6.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for peco lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `peco` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +100,4 @@ Install metadata for peco lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:23:39Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:33:00Z._
