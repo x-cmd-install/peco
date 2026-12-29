@@ -41,7 +41,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.6.0` (2026-02-24)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-28
 - **Assets in release**: 7
 
 ## Popularity
@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 586 · **Open PRs**: 5 · **Closed issues**: 219 · **Open issues**: 1 · **Commits**: 2043
+- **Releases**: 49 · **Merged PRs**: 590 · **Open PRs**: 1 · **Closed issues**: 219 · **Open issues**: 1 · **Commits**: 2051
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 4 | 3 | 0 | 0 | 7 |
-| last60d | 2026-10-29 | 0 | 6 | 4 | 0 | 0 | 9 |
-| 90d | 2026-09-29 | 0 | 10 | 4 | 0 | 0 | 13 |
-| last180d | 2026-07-01 | 0 | 25 | 4 | 0 | 0 | 31 |
-| 360d | 2026-01-02 | 1 | 277 | 5 | 7 | 1 | 332 |
-| last720d | 2025-01-07 | 1 | 281 | 5 | 8 | 1 | 627 |
+| 30d | 2026-11-29 | 0 | 7 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 0 | 10 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 0 | 14 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 0 | 29 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 1 | 281 | 1 | 7 | 1 | 0 |
+| last720d | 2025-01-08 | 1 | 285 | 1 | 8 | 1 | 635 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for peco lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:32:56Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:03:40Z._
