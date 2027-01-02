@@ -14,11 +14,11 @@ x install peco
 
 ## Code insight
 
-Total: **15,601** lines of code across **100** files in the top 5 languages.
+Total: **15,661** lines of code across **100** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 15,569 | 2,073 | 2,929 | 96 |
+| Go | 15,629 | 2,076 | 2,932 | 96 |
 | Makefile | 23 | 0 | 11 | 1 |
 | Sh | 9 | 1 | 0 | 1 |
 | Markdown | 0 | 697 | 373 | 2 |
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.6.0` (2026-02-24)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2027-01-01
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 7,919 · **Forks**: 232 · **Open issues**: 220 · **Contributors**: 61
+- **Stars**: 7,919 · **Forks**: 232 · **Open issues**: 220 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 590 · **Open PRs**: 3 · **Closed issues**: 219 · **Open issues**: 1 · **Commits**: 2051
+- **Releases**: 49 · **Merged PRs**: 591 · **Open PRs**: 2 · **Closed issues**: 219 · **Open issues**: 1 · **Commits**: 2054
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 7 | 2 | 0 | 0 | 10 |
-| last60d | 2026-11-02 | 0 | 10 | 2 | 0 | 0 | 13 |
-| 90d | 2026-10-03 | 0 | 14 | 2 | 0 | 0 | 17 |
-| last180d | 2026-07-05 | 0 | 27 | 2 | 0 | 0 | 35 |
-| 360d | 2026-01-06 | 1 | 281 | 3 | 7 | 1 | 336 |
-| last720d | 2025-01-11 | 1 | 285 | 3 | 8 | 1 | 635 |
+| 30d | 2026-12-03 | 0 | 8 | 1 | 0 | 0 | 12 |
+| last60d | 2026-11-03 | 0 | 11 | 1 | 0 | 0 | 15 |
+| 90d | 2026-10-04 | 0 | 15 | 1 | 0 | 0 | 19 |
+| last180d | 2026-07-06 | 0 | 28 | 1 | 0 | 0 | 37 |
+| 360d | 2026-01-07 | 1 | 282 | 2 | 7 | 1 | 338 |
+| last720d | 2025-01-12 | 1 | 286 | 2 | 8 | 1 | 638 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for peco lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:56:22Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:12:57Z._
